@@ -1,0 +1,16 @@
+node_modules/
+target/
+.next/
+maven/
+backend.zip
+*.log
+.DS_Store
+.env
+/dist
+/build
+.sts4-cache/
+.metadata/
+.project
+.classpath
+.settings/
+.factorypath

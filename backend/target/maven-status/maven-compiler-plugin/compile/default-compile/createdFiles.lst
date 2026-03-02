@@ -1,0 +1,14 @@
+com\infoz\taskmanager\model\Task.class
+com\infoz\taskmanager\repository\UserRepository.class
+com\infoz\taskmanager\repository\TaskRepository.class
+com\infoz\taskmanager\model\User$UserBuilder.class
+com\infoz\taskmanager\config\SecurityConfig.class
+com\infoz\taskmanager\TaskmanagerApplication.class
+com\infoz\taskmanager\dto\LoginRequest.class
+com\infoz\taskmanager\service\TaskService.class
+com\infoz\taskmanager\model\Task$TaskBuilder.class
+com\infoz\taskmanager\controller\AuthController.class
+com\infoz\taskmanager\controller\TaskController.class
+com\infoz\taskmanager\service\AiService.class
+com\infoz\taskmanager\dto\SignupRequest.class
+com\infoz\taskmanager\model\User.class

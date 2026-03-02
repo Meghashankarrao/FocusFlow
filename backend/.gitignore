@@ -1,0 +1,10 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+/logs
+.sts4-cache
+.metadata
+.project
+.classpath
+.settings
+.factorypath
+*.log
